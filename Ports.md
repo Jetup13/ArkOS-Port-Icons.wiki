@@ -1,3 +1,52 @@
+# Moonlight 
+
+<details>
+<summary>Nvidia Setup</summary>
+<br>
+
+1. You'll need to make sure your streaming PC and your rk3326 device with ArkOS are connected to the same network.
+
+2. When you launch Moonlight from the ports menu, you'll be presented with a menu with 2 options, Start Streaming and settings. You'll want to go to settings first and choose the pair option.
+
+3. You'll be presented with a screen asking for the name or IP address of your PC with the Nvidia Geforce Experience app installed.
+
+4. Once you hit the ok button, you should be presented with a pairing dialog box on your PC.
+Enter the 4 digit PIN displayed on your device into the pairing dialog box and click the Connect button.
+
+5. By default, Moonlight is setup to stream Steam from your PC. There are other options available such as Dolphin if you have that installed and configured on your PC.
+
+</details>
+
+<details>
+<summary>AMD Setup</summary>
+<br>
+
+1. For AMD Users use Sunshine
+
+2. Download Sunshine here <https://github.com/loki-47-6F-64/sunshine/releases>
+
+3. Extract files and open sunshine.exe
+
+4. Now got to your browser and enter `https://xxx.xxx.xxx.xxx:47990` where `xxx.xxx.xxx.xxx` is the IP address of your computer
+
+5. You can find out your computers ip address by opening your cmd and entering `ipconfig/all` and look for ipv4 address
+
+6. Create username and password
+
+7. On your device open Moonlight in the ports category
+
+8. Settings > Pair PC > enter your computers IP address
+
+9. It will give you a pin to enter
+
+10. On your web browser hit the pin tab and enter the pin your devices gives you
+
+11. You should now be able to start streaming
+
+12. To open steam go to your web browser > applications tab > and the `Steam BigPicture` entry to `Steam`
+
+</details>
+
 # Tomb Raider 1
 
 <details>
@@ -59,7 +108,8 @@ OpenLara
 ```
 </details>
 
-# Tomb Raider 2
+# Tomb Raider 2 (Removed from portmaster / Not completable) 
+
 <details>
 <summary>Files Needed</summary>
 <br>
@@ -110,7 +160,8 @@ OpenLara
 ```
 </details>
 
-# Tomb Raider 3
+# Tomb Raider 3 (Removed from portmaster / Not completable) 
+
 <details>
 <summary>Files Needed</summary>
 <br>
