@@ -47,6 +47,20 @@ Enter the 4 digit PIN displayed on your device into the pairing dialog box and c
 
 </details>
 
+# Quake 2
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. Place Quake 2 `pak0.pak` inside `ports\quake2\baseq2\` folder
+
+2. For music place `music\track**.ogg` folder and files inside `ports\quake2\base2\` folder. ~ Optional 
+
+3. For videos place `video\***.cin` folder and files inside `ports\quake2\base2\` folder. ~ Optional
+
+</details>
+
 # Tomb Raider 1
 
 <details>
