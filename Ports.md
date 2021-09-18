@@ -1,4 +1,31 @@
-# Moonlight 
+## 2048
+
+<details>
+<summary>Setup</summary>
+<br>
+1. 2048 files are already included and ready to go. Just start 2048 from Ports in the emulationstation menu.
+</details>
+
+## AM2R
+
+<details>
+<summary>Default Setup</summary>
+<br>
+
+1. AM2R files are already included and ready to go. Just start AM2R from Ports in the emulationstation menu.
+</details>
+
+<details>
+<summary>Portmaster Setup</summary>
+<br>
+
+1. Acquire your own AM2R apk
+
+2. Name the apk `am2r.apk` (case-sensitive) and place it in the `ports\am2r\gamedata` folder
+</details>
+
+
+## Moonlight
 
 <details>
 <summary>Nvidia Setup</summary>
@@ -47,7 +74,7 @@ Enter the 4 digit PIN displayed on your device into the pairing dialog box and c
 
 </details>
 
-# Quake 2
+## Quake 2
 
 <details>
 <summary>Files Needed</summary>
@@ -61,7 +88,7 @@ Enter the 4 digit PIN displayed on your device into the pairing dialog box and c
 
 </details>
 
-# Tomb Raider 1
+## Tomb Raider 1
 
 <details>
 <summary>Files Needed</summary>
@@ -122,7 +149,7 @@ OpenLara
 ```
 </details>
 
-# Tomb Raider 2 (Removed from portmaster / Not completable) 
+## Tomb Raider 2 (Removed from portmaster / Not completable) 
 
 <details>
 <summary>Files Needed</summary>
@@ -174,7 +201,7 @@ OpenLara
 ```
 </details>
 
-# Tomb Raider 3 (Removed from portmaster / Not completable) 
+## Tomb Raider 3 (Removed from portmaster / Not completable) 
 
 <details>
 <summary>Files Needed</summary>
