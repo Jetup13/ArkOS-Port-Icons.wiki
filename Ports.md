@@ -88,6 +88,16 @@ Enter the 4 digit PIN displayed on your device into the pairing dialog box and c
 
 </details>
 
+## SuperTux
+
+<details>
+<summary>Setup</summary>
+<br>
+
+1. All files needed are already included 
+
+</details>
+
 ## Tomb Raider 1
 
 <details>
@@ -233,4 +243,62 @@ ports\tombraider3\level\3\*.PNG and *.TR2 (or *.PSX if using PSX version)
 ports\tombraider3\video\3\*.RPL (or *.FMV` if using PSX version)
 OpenLara
 ```
+</details>
+
+## Undertale
+
+<details>
+<summary>GOG Version</summary>
+<br>
+
+1. Download the Linux version `.sh` file
+
+2. Change file extension from `.sh` to `.gz` and open it with 7zip
+
+3. Extract the assets folder from `data\noarch\game\assets` and place them into the `ports\undertale\assets` folder
+
+</details>
+
+<details>
+<summary>Steam Version</summary>
+<br>
+
+1. Open the steam console by pressing windows+r and typing `steam://open/console`
+
+2. Steam console should open and now you can type `download_depot 391540 391544`
+
+3. After the download is finished the Steam Console should give you a location where the downloaded files are located
+
+4. Located files and place the assets folder into the `ports\undertale\assets` folder
+</details>
+
+## Ur-Quan Masters
+
+<details>
+<summary>Setup</summary>
+<br>
+
+1. All files needed are already included.
+
+</details>
+
+## VVVVVV
+
+<details>
+<summary>Setup</summary>
+<br>
+
+1. All files needed are already included.
+
+</details>
+
+## World War II GI
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. Place the `WW2GI.GRP`, `WW2DI.RTS`, and `.CON files` in the `ports\rednukem-WWII\gamedata` folder
+
+2. For music place your `track**.ogg` files in the `ports\rednukem-WWII\gamedata` folder. ~ Optional
 </details>
