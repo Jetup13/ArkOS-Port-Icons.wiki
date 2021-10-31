@@ -24,6 +24,67 @@
 2. Name the apk `am2r.apk` (case-sensitive) and place it in the `ports\am2r\gamedata` folder
 </details>
 
+## Blood
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. Copy these files from your own copy of Blood 1.21 to the `Blood` folder:
+```
+BLOOD.INI
+BLOOD.RFF
+BLOOD000.DEM, ..., BLOOD003.DEM (optional)
+CP01.MAP, ..., CP09.MAP (optional, Cryptic Passage)
+CPART07.AR_ (optional, Cryptic Passage)
+CPART15.AR_ (optional, Cryptic Passage)
+CPBB01.MAP, ..., CPBB04.MAP (optional, Cryptic Passage)
+CPSL.MAP (optional, Cryptic Passage)
+CRYPTIC.INI (optional, Cryptic Passage)
+CRYPTIC.SMK (optional, Cryptic Passage)
+CRYPTIC.WAV (optional, Cryptic Passage)
+GUI.RFF
+SOUNDS.RFF
+SURFACE.DAT
+TILES000.ART, ..., TILES017.ART
+VOXEL.DAT
+```
+</details>
+
+## Blues Brothers
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. Demo is include. For the full expeierence use the Amiga or DOS full games and place these files inside the `bluebrothers\gamedata\` folder:
+
+```
+*.BIN, *.CK1, *.CK2, *.SQL, *.SQV, *.SQZ
+
+```
+</details>
+
+## C-Dogs
+
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. C-Dogs files are already included and ready to go. Just start C-Dogs from Ports in the emulationstation menu.
+
+</details>
+
+## Cannonball (Outrun)
+
+<details>
+<summary>Files Needed</summary>
+<br>
+
+1. Place Outrun rev. B [rom files](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) in the `cannonball\gamedata\` folder.
+ 
+</details>
 
 ## Moonlight
 
